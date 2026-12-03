@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-02",
- "generated_ts": "2026-12-02T19:50:35-08:00",
+ "generated_ts": "2026-12-02T21:19:32-08:00",
  "full_ts": "2026-12-02T09:00:51-08:00",
  "stores": [
   "Azusa",
@@ -630,6 +630,13 @@
     "cups": 23,
     "food": 30,
     "tc": 12
+   },
+   {
+    "date": "2026-12-02",
+    "sales": 496.51,
+    "cups": 61,
+    "food": 23,
+    "tc": 42
    }
   ],
   "Southridge": [
@@ -1255,6 +1262,13 @@
     "cups": 41,
     "food": 42,
     "tc": 50
+   },
+   {
+    "date": "2026-12-02",
+    "sales": 442.43,
+    "cups": 29,
+    "food": 40,
+    "tc": 45
    }
   ]
  },
@@ -1350,11 +1364,11 @@
    },
    {
     "month": "2026-12",
-    "sales": 342.47,
-    "cups": 23,
-    "tc": 12,
-    "sales_ly": 421.59,
-    "tc_ly": 30
+    "sales": 838.98,
+    "cups": 84,
+    "tc": 54,
+    "sales_ly": 835.21,
+    "tc_ly": 60
    }
   ],
   "Southridge": [
@@ -1448,11 +1462,11 @@
    },
    {
     "month": "2026-12",
-    "sales": 558.91,
-    "cups": 41,
-    "tc": 50,
-    "sales_ly": 380.25,
-    "tc_ly": 40
+    "sales": 1001.34,
+    "cups": 70,
+    "tc": 95,
+    "sales_ly": 964.55,
+    "tc_ly": 92
    }
   ]
  },
@@ -60419,42 +60433,42 @@
  "week": {
   "this": {
    "Azusa": {
-    "sales": 2617.33,
-    "cups": 262,
-    "food": 159,
-    "tc": 174
+    "sales": 2627.57,
+    "cups": 268,
+    "food": 157,
+    "tc": 177
    },
    "Southridge": {
-    "sales": 8842.35,
-    "cups": 592,
-    "food": 707,
-    "tc": 703
+    "sales": 8106.47,
+    "cups": 535,
+    "food": 650,
+    "tc": 650
    },
    "total": {
-    "sales": 11459.68,
-    "cups": 854,
-    "food": 866,
-    "tc": 877
+    "sales": 10734.04,
+    "cups": 803,
+    "food": 807,
+    "tc": 827
    }
   },
   "last": {
    "Azusa": {
-    "sales": 2823.81,
-    "cups": 286,
-    "food": 189,
-    "tc": 193
+    "sales": 2868.52,
+    "cups": 298,
+    "food": 176,
+    "tc": 206
    },
    "Southridge": {
-    "sales": 6047.11,
-    "cups": 430,
-    "food": 462,
-    "tc": 490
+    "sales": 6871.89,
+    "cups": 490,
+    "food": 532,
+    "tc": 554
    },
    "total": {
-    "sales": 8870.92,
-    "cups": 716,
-    "food": 651,
-    "tc": 683
+    "sales": 9740.41,
+    "cups": 788,
+    "food": 708,
+    "tc": 760
    }
   }
  },
