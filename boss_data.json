@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-05",
- "generated_ts": "2026-12-05T22:31:23-08:00",
- "full_ts": "2026-12-05T09:10:36-08:00",
+ "generated_ts": "2026-12-05T22:37:05-08:00",
+ "full_ts": "2026-12-05T22:37:05-08:00",
  "stores": [
   "Azusa",
   "Southridge"
@@ -630,6 +630,13 @@
     "cups": 50,
     "food": 38,
     "tc": 32
+   },
+   {
+    "date": "2026-12-05",
+    "sales": 569.95,
+    "cups": 43,
+    "food": 60,
+    "tc": 42
    }
   ],
   "Southridge": [
@@ -1357,9 +1364,9 @@
    },
    {
     "month": "2026-12",
-    "sales": 1824.88,
-    "cups": 183,
-    "tc": 122,
+    "sales": 2394.83,
+    "cups": 226,
+    "tc": 164,
     "sales_ly": 2030.3,
     "tc_ly": 135
    }
@@ -1469,105 +1476,105 @@
     "drinks": [
      {
       "item": "Pearl Milk Tea",
-      "qty": 59,
-      "pct": 18.6
+      "qty": 63,
+      "pct": 21.5
      },
      {
       "item": "Thai Milk Tea",
-      "qty": 24,
+      "qty": 22,
       "pct": 7.5
      },
      {
-      "item": "2 Ladies Milk Tea",
-      "qty": 15,
-      "pct": 4.7
-     },
-     {
-      "item": "BSP Jasmine Milk Tea",
-      "qty": 13,
-      "pct": 4.1
-     },
-     {
-      "item": "BSP with Fresh Milk",
-      "qty": 12,
-      "pct": 3.8
-     },
-     {
       "item": "Rainbow Passion Fruit Green Tea",
-      "qty": 11,
-      "pct": 3.5
+      "qty": 15,
+      "pct": 5.1
      },
      {
-      "item": "Hojicha Milk Tea",
-      "qty": 10,
-      "pct": 3.1
+      "item": "2 Ladies Milk Tea",
+      "qty": 14,
+      "pct": 4.8
      },
      {
       "item": "Passion Fruit & Mango Slush",
+      "qty": 11,
+      "pct": 3.8
+     },
+     {
+      "item": "BSP Jasmine Milk Tea",
+      "qty": 11,
+      "pct": 3.8
+     },
+     {
+      "item": "BSP with Fresh Milk",
       "qty": 10,
-      "pct": 3.1
+      "pct": 3.4
      },
      {
-      "item": "BSP Milk Tea",
+      "item": "Hojicha Milk Tea",
       "qty": 8,
-      "pct": 2.5
+      "pct": 2.7
      },
      {
-      "item": "Strawberry Smoothie",
-      "qty": 8,
-      "pct": 2.5
+      "item": "Chocolate with Choco Crumbs",
+      "qty": 6,
+      "pct": 2.0
+     },
+     {
+      "item": "Taro Slush",
+      "qty": 6,
+      "pct": 2.0
      }
     ],
     "food": [
      {
       "item": "Jumbo Beef Hotdog",
-      "qty": 25,
-      "pct": 11.6
+      "qty": 29,
+      "pct": 12.8
      },
      {
       "item": "Mozza & Hotdog",
-      "qty": 24,
-      "pct": 11.2
-     },
-     {
-      "item": "Original Beef Hotdog",
-      "qty": 21,
-      "pct": 9.8
-     },
-     {
-      "item": "All Mozzarella",
-      "qty": 19,
-      "pct": 8.8
-     },
-     {
-      "item": "Potato Mozzarella",
-      "qty": 18,
-      "pct": 8.4
-     },
-     {
-      "item": "Cheddar Hotdog",
-      "qty": 16,
-      "pct": 7.4
+      "qty": 27,
+      "pct": 11.9
      },
      {
       "item": "Mozzarella & Cheddar",
-      "qty": 14,
-      "pct": 6.5
+      "qty": 23,
+      "pct": 10.2
+     },
+     {
+      "item": "Potato Mozzarella",
+      "qty": 21,
+      "pct": 9.3
+     },
+     {
+      "item": "Cheddar Hotdog",
+      "qty": 20,
+      "pct": 8.8
+     },
+     {
+      "item": "All Mozzarella",
+      "qty": 18,
+      "pct": 8.0
+     },
+     {
+      "item": "Original Beef Hotdog",
+      "qty": 16,
+      "pct": 7.1
      },
      {
       "item": "Hot Cheetos Mozzarella",
-      "qty": 14,
-      "pct": 6.5
+      "qty": 12,
+      "pct": 5.3
      },
      {
       "item": "Fried Chicken Wings",
-      "qty": 10,
-      "pct": 4.7
+      "qty": 9,
+      "pct": 4.0
      },
      {
       "item": "Potato Hotdog",
-      "qty": 9,
-      "pct": 4.2
+      "qty": 6,
+      "pct": 2.7
      }
     ]
    },
@@ -1575,38 +1582,43 @@
     "drinks": [
      {
       "item": "BSP with Fresh Milk",
-      "qty": 46,
-      "pct": 11.6
+      "qty": 53,
+      "pct": 13.3
      },
      {
       "item": "Passion Fruit & Mango Slush",
-      "qty": 34,
-      "pct": 8.6
-     },
-     {
-      "item": "Pearl Milk Tea",
-      "qty": 28,
-      "pct": 7.1
+      "qty": 38,
+      "pct": 9.5
      },
      {
       "item": "Popping Blue Moon",
-      "qty": 22,
-      "pct": 5.6
+      "qty": 27,
+      "pct": 6.8
+     },
+     {
+      "item": "Pearl Milk Tea",
+      "qty": 19,
+      "pct": 4.8
      },
      {
       "item": "Mango Rainbow",
-      "qty": 18,
-      "pct": 4.6
+      "qty": 19,
+      "pct": 4.8
      },
      {
       "item": "Tropical Special",
-      "qty": 17,
-      "pct": 4.3
+      "qty": 16,
+      "pct": 4.0
      },
      {
-      "item": "Matcha Strawberry Love",
+      "item": "Mango Green Tea",
       "qty": 13,
       "pct": 3.3
+     },
+     {
+      "item": "Strawberry Smoothie",
+      "qty": 12,
+      "pct": 3.0
      },
      {
       "item": "Pearl Chocolate",
@@ -1614,12 +1626,7 @@
       "pct": 3.0
      },
      {
-      "item": "Strawberry Smoothie",
-      "qty": 11,
-      "pct": 2.8
-     },
-     {
-      "item": "Strawberry Latte",
+      "item": "Chunky Mango Slush",
       "qty": 11,
       "pct": 2.8
      }
@@ -1628,52 +1635,52 @@
      {
       "item": "All Mozzarella",
       "qty": 124,
-      "pct": 24.8
+      "pct": 22.8
      },
      {
       "item": "Mozza Hotdog",
-      "qty": 58,
-      "pct": 11.6
+      "qty": 70,
+      "pct": 12.9
      },
      {
       "item": "Hotdog",
-      "qty": 37,
-      "pct": 7.4
+      "qty": 45,
+      "pct": 8.3
      },
      {
       "item": "Potato Mozzarella",
-      "qty": 36,
+      "qty": 39,
       "pct": 7.2
      },
      {
       "item": "Chicken Tenders",
-      "qty": 33,
-      "pct": 6.6
-     },
-     {
-      "item": "Cheesy Hot Cheetos Beef Hotdog",
-      "qty": 24,
-      "pct": 4.8
-     },
-     {
-      "item": "Chicken Sandwich",
-      "qty": 24,
-      "pct": 4.8
-     },
-     {
-      "item": "Sprite",
-      "qty": 20,
-      "pct": 4.0
+      "qty": 37,
+      "pct": 6.8
      },
      {
       "item": "Original Hotdog",
-      "qty": 19,
-      "pct": 3.8
+      "qty": 28,
+      "pct": 5.1
      },
      {
-      "item": "Potato Hotdog",
-      "qty": 17,
-      "pct": 3.4
+      "item": "Mozzarella & Cheddar",
+      "qty": 24,
+      "pct": 4.4
+     },
+     {
+      "item": "Coke",
+      "qty": 21,
+      "pct": 3.9
+     },
+     {
+      "item": "Cheesy Hot Cheetos Beef Hotdog",
+      "qty": 20,
+      "pct": 3.7
+     },
+     {
+      "item": "Chicken Sandwich",
+      "qty": 20,
+      "pct": 3.7
      }
     ]
    }
@@ -1683,18 +1690,23 @@
     "drinks": [
      {
       "item": "Pearl Milk Tea",
-      "qty": 88,
-      "pct": 15.0
+      "qty": 94,
+      "pct": 16.1
      },
      {
       "item": "Thai Milk Tea",
-      "qty": 39,
-      "pct": 6.6
+      "qty": 40,
+      "pct": 6.9
      },
      {
       "item": "2 Ladies Milk Tea",
-      "qty": 39,
-      "pct": 6.6
+      "qty": 31,
+      "pct": 5.3
+     },
+     {
+      "item": "BSP with Fresh Milk",
+      "qty": 25,
+      "pct": 4.3
      },
      {
       "item": "BSP Jasmine Milk Tea",
@@ -1702,86 +1714,81 @@
       "pct": 4.1
      },
      {
-      "item": "Tropical Special",
-      "qty": 22,
-      "pct": 3.7
-     },
-     {
-      "item": "BSP with Fresh Milk",
-      "qty": 22,
-      "pct": 3.7
-     },
-     {
       "item": "Rainbow Passion Fruit Green Tea",
-      "qty": 20,
-      "pct": 3.4
+      "qty": 23,
+      "pct": 3.9
+     },
+     {
+      "item": "Tropical Special",
+      "qty": 23,
+      "pct": 3.9
      },
      {
       "item": "Passion Fruit & Mango Slush",
+      "qty": 19,
+      "pct": 3.3
+     },
+     {
+      "item": "Strawberry Smoothie",
       "qty": 18,
       "pct": 3.1
      },
      {
-      "item": "Strawberry Smoothie",
-      "qty": 17,
-      "pct": 2.9
-     },
-     {
       "item": "Hojicha Milk Tea",
-      "qty": 17,
-      "pct": 2.9
+      "qty": 16,
+      "pct": 2.7
      }
     ],
     "food": [
      {
       "item": "Jumbo Beef Hotdog",
-      "qty": 40,
-      "pct": 10.7
-     },
-     {
-      "item": "Potato Mozzarella",
-      "qty": 39,
-      "pct": 10.5
+      "qty": 45,
+      "pct": 11.5
      },
      {
       "item": "Mozza & Hotdog",
-      "qty": 39,
-      "pct": 10.5
+      "qty": 44,
+      "pct": 11.3
      },
      {
       "item": "Mozzarella & Cheddar",
-      "qty": 34,
-      "pct": 9.1
+      "qty": 38,
+      "pct": 9.7
+     },
+     {
+      "item": "Potato Mozzarella",
+      "qty": 36,
+      "pct": 9.2
+     },
+     {
+      "item": "Original Beef Hotdog",
+      "qty": 33,
+      "pct": 8.5
      },
      {
       "item": "All Mozzarella",
       "qty": 32,
-      "pct": 8.6
+      "pct": 8.2
      },
      {
       "item": "Hot Cheetos Mozzarella",
-      "qty": 32,
-      "pct": 8.6
-     },
-     {
-      "item": "Original Beef Hotdog",
       "qty": 28,
-      "pct": 7.5
+      "pct": 7.2
      },
      {
       "item": "Cheddar Hotdog",
-      "qty": 23,
-      "pct": 6.2
+      "qty": 27,
+      "pct": 6.9
      },
      {
       "item": "Potato Hotdog",
-      "qty": 15,
-      "pct": 4.0
+      "qty": 14,
+      "pct": 3.6
      },
      {
       "item": "Delivery Fees",
-      "qty": 13,
-      "pct": 3.5
+      "qty": 14,
+      "pct": 3.6
      }
     ]
    },
@@ -1789,104 +1796,104 @@
     "drinks": [
      {
       "item": "BSP with Fresh Milk",
-      "qty": 121,
-      "pct": 11.7
+      "qty": 141,
+      "pct": 13.8
      },
      {
       "item": "Passion Fruit & Mango Slush",
       "qty": 69,
-      "pct": 6.7
+      "pct": 6.8
      },
      {
       "item": "Popping Blue Moon",
       "qty": 68,
-      "pct": 6.6
+      "pct": 6.7
      },
      {
       "item": "Pearl Milk Tea",
       "qty": 62,
-      "pct": 6.0
+      "pct": 6.1
      },
      {
       "item": "Tropical Special",
-      "qty": 58,
-      "pct": 5.6
+      "qty": 52,
+      "pct": 5.1
      },
      {
       "item": "Mango Rainbow",
-      "qty": 52,
-      "pct": 5.0
-     },
-     {
-      "item": "Pearl Chocolate",
-      "qty": 39,
-      "pct": 3.8
-     },
-     {
-      "item": "Matcha Strawberry Love",
-      "qty": 33,
-      "pct": 3.2
-     },
-     {
-      "item": "Taro",
-      "qty": 32,
-      "pct": 3.1
+      "qty": 50,
+      "pct": 4.9
      },
      {
       "item": "Strawberry Smoothie",
+      "qty": 35,
+      "pct": 3.4
+     },
+     {
+      "item": "Pearl Chocolate",
+      "qty": 34,
+      "pct": 3.3
+     },
+     {
+      "item": "Chunky Mango Slush",
       "qty": 32,
       "pct": 3.1
+     },
+     {
+      "item": "Matcha Strawberry Love",
+      "qty": 31,
+      "pct": 3.0
      }
     ],
     "food": [
      {
       "item": "All Mozzarella",
-      "qty": 275,
-      "pct": 23.1
+      "qty": 274,
+      "pct": 22.4
      },
      {
       "item": "Mozza Hotdog",
-      "qty": 145,
-      "pct": 12.2
+      "qty": 161,
+      "pct": 13.2
      },
      {
       "item": "Chicken Tenders",
-      "qty": 90,
-      "pct": 7.6
+      "qty": 92,
+      "pct": 7.5
      },
      {
       "item": "Hotdog",
-      "qty": 86,
-      "pct": 7.2
+      "qty": 91,
+      "pct": 7.4
      },
      {
       "item": "Potato Mozzarella",
-      "qty": 73,
-      "pct": 6.1
-     },
-     {
-      "item": "Crunchy Fries",
-      "qty": 67,
-      "pct": 5.6
+      "qty": 80,
+      "pct": 6.5
      },
      {
       "item": "Original Hotdog",
-      "qty": 61,
-      "pct": 5.1
+      "qty": 72,
+      "pct": 5.9
      },
      {
-      "item": "Chicken Sandwich",
-      "qty": 53,
-      "pct": 4.5
+      "item": "Crunchy Fries",
+      "qty": 58,
+      "pct": 4.7
      },
      {
       "item": "Cheesy Hot Cheetos Beef Hotdog",
-      "qty": 50,
+      "qty": 51,
       "pct": 4.2
      },
      {
+      "item": "Chicken Sandwich",
+      "qty": 48,
+      "pct": 3.9
+     },
+     {
       "item": "Coke",
-      "qty": 42,
+      "qty": 43,
       "pct": 3.5
      }
     ]
@@ -1897,33 +1904,33 @@
     "drinks": [
      {
       "item": "Pearl Milk Tea",
-      "qty": 170,
-      "pct": 11.9
+      "qty": 173,
+      "pct": 12.3
      },
      {
       "item": "2 Ladies Milk Tea",
-      "qty": 112,
-      "pct": 7.9
+      "qty": 105,
+      "pct": 7.5
      },
      {
       "item": "Tropical Special",
-      "qty": 74,
-      "pct": 5.2
+      "qty": 75,
+      "pct": 5.3
      },
      {
       "item": "Thai Milk Tea",
-      "qty": 68,
-      "pct": 4.8
+      "qty": 70,
+      "pct": 5.0
      },
      {
       "item": "Brown Sugar Pearl with Milk",
-      "qty": 59,
+      "qty": 57,
       "pct": 4.1
      },
      {
       "item": "Passion Fruit & Mango Slush",
-      "qty": 47,
-      "pct": 3.3
+      "qty": 48,
+      "pct": 3.4
      },
      {
       "item": "Taro",
@@ -1931,70 +1938,70 @@
       "pct": 2.5
      },
      {
-      "item": "Strawberry Smoothie",
-      "qty": 35,
-      "pct": 2.5
-     },
-     {
-      "item": "Taro Slush",
-      "qty": 35,
-      "pct": 2.5
+      "item": "Rainbow Passion Fruit Green Tea",
+      "qty": 34,
+      "pct": 2.4
      },
      {
       "item": "Pudding Milk Tea",
       "qty": 34,
       "pct": 2.4
+     },
+     {
+      "item": "Taro Slush",
+      "qty": 33,
+      "pct": 2.3
      }
     ],
     "food": [
      {
       "item": "Mozza & Hotdog",
-      "qty": 109,
-      "pct": 11.7
+      "qty": 114,
+      "pct": 12.0
      },
      {
       "item": "Jumbo Beef Hotdog",
-      "qty": 106,
-      "pct": 11.3
+      "qty": 108,
+      "pct": 11.4
      },
      {
       "item": "Potato Mozzarella",
       "qty": 97,
-      "pct": 10.4
+      "pct": 10.2
      },
      {
       "item": "Mozzarella & Cheddar",
-      "qty": 81,
-      "pct": 8.7
+      "qty": 82,
+      "pct": 8.6
      },
      {
       "item": "All Mozzarella",
-      "qty": 78,
-      "pct": 8.4
+      "qty": 76,
+      "pct": 8.0
      },
      {
       "item": "Original Beef Hotdog",
-      "qty": 65,
-      "pct": 7.0
-     },
-     {
-      "item": "Hot Cheetos Mozzarella",
-      "qty": 61,
-      "pct": 6.5
+      "qty": 70,
+      "pct": 7.4
      },
      {
       "item": "Cheddar Hotdog",
-      "qty": 59,
-      "pct": 6.3
+      "qty": 64,
+      "pct": 6.7
+     },
+     {
+      "item": "Hot Cheetos Mozzarella",
+      "qty": 63,
+      "pct": 6.6
      },
      {
       "item": "Potato Hotdog",
-      "qty": 45,
+      "qty": 46,
       "pct": 4.8
      },
      {
       "item": "Hot Cheetos Beef Hotdog",
-      "qty": 27,
+      "qty": 28,
       "pct": 2.9
      }
     ]
@@ -2003,105 +2010,105 @@
     "drinks": [
      {
       "item": "Passion Fruit & Mango Slush",
-      "qty": 160,
+      "qty": 167,
       "pct": 8.1
      },
      {
       "item": "Brown Sugar Pearl with Fresh Milk",
-      "qty": 149,
-      "pct": 7.5
+      "qty": 146,
+      "pct": 7.1
      },
      {
       "item": "BSP with Fresh Milk",
-      "qty": 121,
-      "pct": 6.1
-     },
-     {
-      "item": "Tropical Special",
-      "qty": 116,
-      "pct": 5.8
+      "qty": 141,
+      "pct": 6.8
      },
      {
       "item": "Pearl Milk Tea",
-      "qty": 115,
+      "qty": 120,
       "pct": 5.8
+     },
+     {
+      "item": "Tropical Special",
+      "qty": 118,
+      "pct": 5.7
      },
      {
       "item": "Mango Rainbow",
       "qty": 110,
-      "pct": 5.5
+      "pct": 5.3
      },
      {
       "item": "Popping Blue Moon",
-      "qty": 104,
+      "qty": 107,
       "pct": 5.2
      },
      {
       "item": "Matcha Strawberry Love",
-      "qty": 75,
-      "pct": 3.8
-     },
-     {
-      "item": "Pearl Chocolate",
-      "qty": 64,
-      "pct": 3.2
+      "qty": 76,
+      "pct": 3.7
      },
      {
       "item": "Strawberry Smoothie",
-      "qty": 63,
+      "qty": 68,
+      "pct": 3.3
+     },
+     {
+      "item": "Pearl Chocolate",
+      "qty": 67,
       "pct": 3.2
      }
     ],
     "food": [
      {
       "item": "All Mozzarella",
-      "qty": 469,
-      "pct": 22.5
+      "qty": 494,
+      "pct": 22.1
      },
      {
       "item": "Mozza Hotdog",
-      "qty": 251,
-      "pct": 12.0
+      "qty": 275,
+      "pct": 12.3
      },
      {
       "item": "Potato Mozzarella",
-      "qty": 176,
-      "pct": 8.4
+      "qty": 183,
+      "pct": 8.2
      },
      {
       "item": "Chicken Tenders",
-      "qty": 127,
-      "pct": 6.1
+      "qty": 141,
+      "pct": 6.3
      },
      {
       "item": "Original Hotdog",
-      "qty": 120,
+      "qty": 129,
       "pct": 5.8
      },
      {
+      "item": "Hotdog",
+      "qty": 124,
+      "pct": 5.6
+     },
+     {
       "item": "Crunchy Fries",
-      "qty": 110,
-      "pct": 5.3
+      "qty": 114,
+      "pct": 5.1
      },
      {
       "item": "Cheesy Hot Cheetos Beef Hotdog",
-      "qty": 104,
-      "pct": 5.0
-     },
-     {
-      "item": "Hotdog",
-      "qty": 104,
-      "pct": 5.0
+      "qty": 106,
+      "pct": 4.7
      },
      {
       "item": "Chicken Sandwich",
-      "qty": 81,
+      "qty": 87,
       "pct": 3.9
      },
      {
       "item": "Potato Hotdog",
-      "qty": 77,
-      "pct": 3.7
+      "qty": 80,
+      "pct": 3.6
      }
     ]
    }
@@ -2538,88 +2545,88 @@
  "new_items_share": {
   "7d": {
    "Azusa": {
-    "qty_new": 55,
-    "qty_all": 533,
-    "amt_new": 384.12,
-    "amt_all": 3192.35,
+    "qty_new": 48,
+    "qty_all": 519,
+    "amt_new": 335.77,
+    "amt_all": 3013.06,
     "detail": [
      {
       "item": "Hojicha Milk Tea",
-      "qty": 10,
-      "amt": 59.25,
-      "pct": 3.1
-     },
-     {
-      "item": "Black Tea Latte with Biscoff® Biscuits Crumbs",
-      "qty": 5,
-      "amt": 40.5,
-      "pct": 1.6
+      "qty": 8,
+      "amt": 46.75,
+      "pct": 2.7
      },
      {
       "item": "Grapefruit Green Tea",
       "qty": 5,
       "amt": 36.0,
-      "pct": 1.6
-     },
-     {
-      "item": "Hojicha Pearl Coconut Milk Tea",
-      "qty": 5,
-      "amt": 28.4,
-      "pct": 1.6
+      "pct": 1.7
      },
      {
       "item": "Mango Pomelo Crystal Smoothie",
-      "qty": 4,
-      "amt": 33.0,
-      "pct": 1.3
+      "qty": 5,
+      "amt": 40.5,
+      "pct": 1.7
      },
      {
-      "item": "Hojicha",
-      "qty": 3,
-      "amt": 16.5,
-      "pct": 0.9
+      "item": "Black Tea Latte with Biscoff® Biscuits Crumbs",
+      "qty": 4,
+      "amt": 33.0,
+      "pct": 1.4
      },
      {
       "item": "Chunky Mango Slush",
       "qty": 3,
       "amt": 26.1,
-      "pct": 0.9
+      "pct": 1.0
+     },
+     {
+      "item": "Hojicha",
+      "qty": 3,
+      "amt": 16.5,
+      "pct": 1.0
      },
      {
       "item": "Hojicha Milk Tea w/ Salty Cream",
       "qty": 3,
       "amt": 21.37,
-      "pct": 0.9
+      "pct": 1.0
+     },
+     {
+      "item": "Hojicha Pearl Coconut Milk Tea",
+      "qty": 3,
+      "amt": 14.8,
+      "pct": 1.0
      },
      {
       "item": "Peach Milk Tea",
       "qty": 3,
       "amt": 25.77,
-      "pct": 0.9
-     },
-     {
-      "item": "Peach Smoothie",
-      "qty": 3,
-      "amt": 23.4,
-      "pct": 0.9
-     },
-     {
-      "item": "Chunky Spicy Mango Slush",
-      "qty": 2,
-      "amt": 11.92,
-      "pct": 0.6
+      "pct": 1.0
      },
      {
       "item": "Chunky Mango Coconut Milk Tea",
       "qty": 2,
       "amt": 11.56,
-      "pct": 0.6
+      "pct": 0.7
+     },
+     {
+      "item": "Chunky Spicy Mango Slush",
+      "qty": 2,
+      "amt": 11.92,
+      "pct": 0.7
      },
      {
       "item": "Matcha Strawberry Latte",
       "qty": 2,
       "amt": 13.8,
-      "pct": 0.6
+      "pct": 0.7
+     },
+     {
+      "item": "Peach Smoothie",
+      "qty": 2,
+      "amt": 15.85,
+      "pct": 0.7
      },
      {
       "item": "Hojicha 2 Ladies",
@@ -2634,18 +2641,6 @@
       "pct": 0.3
      },
      {
-      "item": "Matcha Peach Latte",
-      "qty": 1,
-      "amt": 6.9,
-      "pct": 0.3
-     },
-     {
-      "item": "Milk Tea Frappe with Biscoff® Biscuits Crumbs",
-      "qty": 1,
-      "amt": 7.8,
-      "pct": 0.3
-     },
-     {
       "item": "Peach & Strawberry Iced Tea",
       "qty": 1,
       "amt": 10.86,
@@ -2654,76 +2649,82 @@
     ]
    },
    "Southridge": {
-    "qty_new": 134,
-    "qty_all": 895,
-    "amt_new": 1207.37,
-    "amt_all": 6044.26,
+    "qty_new": 128,
+    "qty_all": 942,
+    "amt_new": 1157.26,
+    "amt_all": 6310.49,
     "detail": [
      {
       "item": "Chicken Tenders",
-      "qty": 33,
-      "amt": 308.61,
-      "pct": 6.6
+      "qty": 37,
+      "amt": 344.57,
+      "pct": 6.8
      },
      {
       "item": "Chicken Sandwich",
-      "qty": 24,
-      "amt": 227.7,
-      "pct": 4.8
+      "qty": 20,
+      "amt": 187.76,
+      "pct": 3.7
      },
      {
       "item": "Classic Burger",
-      "qty": 11,
-      "amt": 111.88,
+      "qty": 12,
+      "amt": 121.87,
       "pct": 2.2
      },
      {
       "item": "Chunky Mango Slush",
-      "qty": 10,
-      "amt": 73.5,
-      "pct": 2.5
-     },
-     {
-      "item": "Chunky Spicy Mango Slush",
-      "qty": 9,
-      "amt": 70.75,
-      "pct": 2.3
-     },
-     {
-      "item": "Chunky Mango Coconut Milk Tea",
-      "qty": 8,
-      "amt": 59.86,
-      "pct": 2.0
-     },
-     {
-      "item": "Chipotle Burger",
-      "qty": 7,
-      "amt": 77.92,
-      "pct": 1.4
-     },
-     {
-      "item": "Matcha Strawberry Latte",
-      "qty": 6,
-      "amt": 47.15,
-      "pct": 1.5
+      "qty": 11,
+      "amt": 81.0,
+      "pct": 2.8
      },
      {
       "item": "32oz Quencher Cup",
+      "qty": 8,
+      "amt": 69.02,
+      "pct": 2.0
+     },
+     {
+      "item": "Matcha Strawberry Latte",
+      "qty": 7,
+      "amt": 54.55,
+      "pct": 1.8
+     },
+     {
+      "item": "Chipotle Burger",
       "qty": 6,
-      "amt": 52.7,
+      "amt": 64.94,
+      "pct": 1.1
+     },
+     {
+      "item": "Chunky Spicy Mango Slush",
+      "qty": 6,
+      "amt": 47.5,
       "pct": 1.5
      },
      {
-      "item": "Peach Milk Tea",
+      "item": "Matcha Mango Latte",
       "qty": 5,
-      "amt": 40.62,
+      "amt": 38.5,
       "pct": 1.3
      },
      {
-      "item": "Matcha Mango Latte",
+      "item": "Chunky Mango Coconut Milk Tea",
       "qty": 4,
-      "amt": 31.1,
+      "amt": 30.66,
       "pct": 1.0
+     },
+     {
+      "item": "Peach Milk Tea",
+      "qty": 4,
+      "amt": 33.57,
+      "pct": 1.0
+     },
+     {
+      "item": "Bacon & Cheese Burger",
+      "qty": 3,
+      "amt": 36.95,
+      "pct": 0.6
      },
      {
       "item": "BBQ Burger",
@@ -2733,26 +2734,14 @@
      },
      {
       "item": "Mango Pomelo Crystal Smoothie",
-      "qty": 2,
-      "amt": 15.6,
-      "pct": 0.5
-     },
-     {
-      "item": "Bacon & Cheese Burger",
-      "qty": 2,
-      "amt": 23.97,
-      "pct": 0.4
+      "qty": 1,
+      "amt": 7.8,
+      "pct": 0.3
      },
      {
       "item": "Peach & Strawberry Iced Tea",
-      "qty": 2,
-      "amt": 17.35,
-      "pct": 0.5
-     },
-     {
-      "item": "Matcha Peach Latte",
       "qty": 1,
-      "amt": 7.4,
+      "amt": 8.3,
       "pct": 0.3
      },
      {
@@ -2760,40 +2749,34 @@
       "qty": 1,
       "amt": 8.3,
       "pct": 0.3
-     },
-     {
-      "item": "Pepper Jack Burger",
-      "qty": 1,
-      "amt": 10.99,
-      "pct": 0.2
      }
     ]
    },
    "total": {
-    "qty_new": 189,
-    "qty_all": 1428,
-    "amt_new": 1591.49,
-    "amt_all": 9236.61
+    "qty_new": 176,
+    "qty_all": 1461,
+    "amt_new": 1493.03,
+    "amt_all": 9323.55
    }
   },
   "14d": {
    "Azusa": {
-    "qty_new": 101,
-    "qty_all": 961,
-    "amt_new": 683.37,
-    "amt_all": 5763.49,
+    "qty_new": 97,
+    "qty_all": 973,
+    "amt_new": 656.37,
+    "amt_all": 5735.69,
     "detail": [
      {
       "item": "Hojicha Milk Tea",
-      "qty": 17,
-      "amt": 99.14,
-      "pct": 2.9
+      "qty": 16,
+      "amt": 91.84,
+      "pct": 2.7
      },
      {
       "item": "Mango Pomelo Crystal Smoothie",
-      "qty": 8,
-      "amt": 63.0,
-      "pct": 1.4
+      "qty": 10,
+      "amt": 78.0,
+      "pct": 1.7
      },
      {
       "item": "Hojicha Pearl Coconut Milk Tea",
@@ -2803,9 +2786,9 @@
      },
      {
       "item": "Grapefruit Green Tea",
-      "qty": 7,
-      "amt": 50.35,
-      "pct": 1.2
+      "qty": 6,
+      "amt": 43.55,
+      "pct": 1.0
      },
      {
       "item": "Hojicha",
@@ -2821,9 +2804,9 @@
      },
      {
       "item": "Hojicha Milk Tea w/ Salty Cream",
-      "qty": 6,
-      "amt": 39.43,
-      "pct": 1.0
+      "qty": 5,
+      "amt": 32.78,
+      "pct": 0.9
      },
      {
       "item": "Peach Milk Tea",
@@ -2832,21 +2815,9 @@
       "pct": 0.9
      },
      {
-      "item": "Matcha Strawberry Latte",
-      "qty": 5,
-      "amt": 31.8,
-      "pct": 0.9
-     },
-     {
       "item": "Black Tea Latte with Biscoff® Biscuits Crumbs",
       "qty": 5,
       "amt": 40.5,
-      "pct": 0.9
-     },
-     {
-      "item": "Chunky Mango Coconut Milk Tea",
-      "qty": 5,
-      "amt": 31.96,
       "pct": 0.9
      },
      {
@@ -2862,6 +2833,12 @@
       "pct": 0.9
      },
      {
+      "item": "Matcha Strawberry Latte",
+      "qty": 4,
+      "amt": 24.15,
+      "pct": 0.7
+     },
+     {
       "item": "Milk Tea Frappe with Biscoff® Biscuits Crumbs",
       "qty": 4,
       "amt": 28.6,
@@ -2872,6 +2849,12 @@
       "qty": 4,
       "amt": 40.08,
       "pct": 0.7
+     },
+     {
+      "item": "Chunky Mango Coconut Milk Tea",
+      "qty": 3,
+      "amt": 18.36,
+      "pct": 0.5
      },
      {
       "item": "Peach Smoothie",
@@ -2894,64 +2877,58 @@
     ]
    },
    "Southridge": {
-    "qty_new": 342,
-    "qty_all": 2221,
-    "amt_new": 3078.09,
-    "amt_all": 15046.53,
+    "qty_new": 321,
+    "qty_all": 2241,
+    "amt_new": 2863.97,
+    "amt_all": 15076.73,
     "detail": [
      {
       "item": "Chicken Tenders",
-      "qty": 90,
-      "amt": 847.38,
-      "pct": 7.6
+      "qty": 92,
+      "amt": 860.49,
+      "pct": 7.5
      },
      {
       "item": "Chicken Sandwich",
-      "qty": 53,
-      "amt": 502.13,
-      "pct": 4.5
+      "qty": 48,
+      "amt": 453.2,
+      "pct": 3.9
      },
      {
       "item": "Chunky Mango Slush",
-      "qty": 31,
-      "amt": 236.85,
-      "pct": 3.0
+      "qty": 32,
+      "amt": 243.6,
+      "pct": 3.1
      },
      {
       "item": "Classic Burger",
-      "qty": 26,
-      "amt": 268.69,
-      "pct": 2.2
+      "qty": 25,
+      "amt": 254.72,
+      "pct": 2.0
      },
      {
       "item": "Chunky Mango Coconut Milk Tea",
-      "qty": 23,
-      "amt": 172.28,
-      "pct": 2.2
-     },
-     {
-      "item": "Chunky Spicy Mango Slush",
-      "qty": 18,
-      "amt": 141.25,
-      "pct": 1.7
+      "qty": 20,
+      "amt": 148.92,
+      "pct": 2.0
      },
      {
       "item": "Matcha Strawberry Latte",
       "qty": 16,
-      "amt": 126.65,
+      "amt": 124.4,
       "pct": 1.6
      },
      {
-      "item": "Chipotle Burger",
-      "qty": 13,
-      "amt": 147.84,
-      "pct": 1.1
+      "item": "Chunky Spicy Mango Slush",
+      "qty": 15,
+      "amt": 118.0,
+      "pct": 1.5
      },
      {
       "item": "Matcha Mango Latte",
-      "qty": 12,
-      "amt": 91.06,
-      "pct": 1.2
+      "qty": 10,
+      "amt": 75.51,
+      "pct": 1.0
      },
      {
       "item": "Peach Milk Tea",
@@ -2961,14 +2938,14 @@
      },
      {
       "item": "32oz Quencher Cup",
-      "qty": 8,
-      "amt": 69.7,
-      "pct": 0.8
+      "qty": 9,
+      "amt": 77.52,
+      "pct": 0.9
      },
      {
-      "item": "Bacon & Cheese Burger",
-      "qty": 8,
-      "amt": 91.9,
+      "item": "Chipotle Burger",
+      "qty": 9,
+      "amt": 103.88,
       "pct": 0.7
      },
      {
@@ -2980,7 +2957,7 @@
      {
       "item": "BBQ Burger",
       "qty": 7,
-      "amt": 77.89,
+      "amt": 75.9,
       "pct": 0.6
      },
      {
@@ -2991,49 +2968,55 @@
      },
      {
       "item": "Peach Smoothie",
-      "qty": 6,
-      "amt": 46.79,
-      "pct": 0.6
+      "qty": 5,
+      "amt": 38.49,
+      "pct": 0.5
+     },
+     {
+      "item": "Bacon & Cheese Burger",
+      "qty": 4,
+      "amt": 47.94,
+      "pct": 0.3
      },
      {
       "item": "Pepper Jack Burger",
-      "qty": 5,
-      "amt": 58.93,
-      "pct": 0.4
-     },
-     {
-      "item": "Onion Rings",
-      "qty": 2,
-      "amt": 10.58,
-      "pct": 0.2
+      "qty": 4,
+      "amt": 47.94,
+      "pct": 0.3
      },
      {
       "item": "Matcha Peach Latte",
       "qty": 1,
       "amt": 7.4,
       "pct": 0.1
+     },
+     {
+      "item": "Onion Rings",
+      "qty": 1,
+      "amt": 5.29,
+      "pct": 0.1
      }
     ]
    },
    "total": {
-    "qty_new": 443,
-    "qty_all": 3182,
-    "amt_new": 3761.46,
-    "amt_all": 20810.02
+    "qty_new": 418,
+    "qty_all": 3214,
+    "amt_new": 3520.34,
+    "amt_all": 20812.42
    }
   },
   "30d": {
    "Azusa": {
-    "qty_new": 252,
-    "qty_all": 2357,
-    "amt_new": 1724.95,
-    "amt_all": 13918.05,
+    "qty_new": 246,
+    "qty_all": 2356,
+    "amt_new": 1682.58,
+    "amt_all": 13932.92,
     "detail": [
      {
       "item": "Hojicha Milk Tea",
-      "qty": 28,
-      "amt": 154.09,
-      "pct": 2.0
+      "qty": 29,
+      "amt": 160.34,
+      "pct": 2.1
      },
      {
       "item": "Mango Pomelo Crystal Smoothie",
@@ -3043,9 +3026,9 @@
      },
      {
       "item": "Chunky Mango Slush",
-      "qty": 23,
-      "amt": 169.08,
-      "pct": 1.6
+      "qty": 21,
+      "amt": 155.08,
+      "pct": 1.5
      },
      {
       "item": "Milk Tea Frappe with Biscoff® Biscuits Crumbs",
@@ -3067,14 +3050,8 @@
      },
      {
       "item": "Peach & Strawberry Iced Tea",
-      "qty": 14,
-      "amt": 128.46,
-      "pct": 1.0
-     },
-     {
-      "item": "Chunky Mango Coconut Milk Tea",
       "qty": 13,
-      "amt": 79.56,
+      "amt": 120.16,
       "pct": 0.9
      },
      {
@@ -3087,7 +3064,13 @@
       "item": "Matcha Strawberry Latte",
       "qty": 12,
       "amt": 82.15,
-      "pct": 0.8
+      "pct": 0.9
+     },
+     {
+      "item": "Chunky Mango Coconut Milk Tea",
+      "qty": 12,
+      "amt": 72.76,
+      "pct": 0.9
      },
      {
       "item": "Grapefruit Green Tea",
@@ -3097,9 +3080,9 @@
      },
      {
       "item": "Peach Milk Tea",
-      "qty": 11,
-      "amt": 88.14,
-      "pct": 0.8
+      "qty": 10,
+      "amt": 81.09,
+      "pct": 0.7
      },
      {
       "item": "Black Tea Latte with Biscoff® Biscuits Crumbs",
@@ -3108,27 +3091,27 @@
       "pct": 0.7
      },
      {
-      "item": "Chunky Spicy Mango Slush",
-      "qty": 9,
-      "amt": 59.84,
-      "pct": 0.6
-     },
-     {
-      "item": "32oz Quencher Cup",
-      "qty": 8,
-      "amt": 59.5,
-      "pct": 0.6
-     },
-     {
       "item": "Peach Smoothie",
       "qty": 8,
       "amt": 60.78,
       "pct": 0.6
      },
      {
+      "item": "Chunky Spicy Mango Slush",
+      "qty": 8,
+      "amt": 55.87,
+      "pct": 0.6
+     },
+     {
       "item": "Hojicha",
       "qty": 7,
       "amt": 32.06,
+      "pct": 0.5
+     },
+     {
+      "item": "32oz Quencher Cup",
+      "qty": 7,
+      "amt": 51.0,
       "pct": 0.5
      },
      {
@@ -3146,64 +3129,76 @@
     ]
    },
    "Southridge": {
-    "qty_new": 555,
-    "qty_all": 4069,
-    "amt_new": 4917.58,
-    "amt_all": 27540.84,
+    "qty_new": 587,
+    "qty_all": 4297,
+    "amt_new": 5206.52,
+    "amt_all": 29040.76,
     "detail": [
      {
       "item": "Chicken Tenders",
-      "qty": 127,
-      "amt": 1181.14,
-      "pct": 6.1
+      "qty": 141,
+      "amt": 1308.99,
+      "pct": 6.3
      },
      {
       "item": "Chicken Sandwich",
-      "qty": 81,
-      "amt": 771.75,
+      "qty": 87,
+      "amt": 829.67,
       "pct": 3.9
      },
      {
       "item": "Chunky Mango Slush",
-      "qty": 47,
-      "amt": 362.1,
-      "pct": 2.4
+      "qty": 51,
+      "amt": 392.1,
+      "pct": 2.5
      },
      {
       "item": "Classic Burger",
-      "qty": 37,
-      "amt": 378.58,
-      "pct": 1.8
+      "qty": 39,
+      "amt": 398.56,
+      "pct": 1.7
      },
      {
       "item": "Chunky Mango Coconut Milk Tea",
       "qty": 36,
       "amt": 267.18,
-      "pct": 1.8
+      "pct": 1.7
      },
      {
       "item": "Chunky Spicy Mango Slush",
       "qty": 36,
       "amt": 281.5,
-      "pct": 1.8
+      "pct": 1.7
      },
      {
       "item": "Matcha Strawberry Latte",
-      "qty": 29,
-      "amt": 225.85,
+      "qty": 31,
+      "amt": 240.65,
       "pct": 1.5
      },
      {
       "item": "Peach & Strawberry Iced Tea",
-      "qty": 26,
-      "amt": 211.05,
-      "pct": 1.3
+      "qty": 25,
+      "amt": 202.75,
+      "pct": 1.2
      },
      {
       "item": "Chipotle Burger",
       "qty": 18,
       "amt": 204.78,
-      "pct": 0.9
+      "pct": 0.8
+     },
+     {
+      "item": "32oz Quencher Cup",
+      "qty": 17,
+      "amt": 152.32,
+      "pct": 0.8
+     },
+     {
+      "item": "Bacon & Cheese Burger",
+      "qty": 16,
+      "amt": 181.29,
+      "pct": 0.7
      },
      {
       "item": "Peach Smoothie",
@@ -3212,28 +3207,16 @@
       "pct": 0.8
      },
      {
-      "item": "32oz Quencher Cup",
-      "qty": 15,
-      "amt": 136.0,
-      "pct": 0.8
-     },
-     {
-      "item": "Bacon & Cheese Burger",
-      "qty": 15,
-      "amt": 168.31,
-      "pct": 0.7
-     },
-     {
       "item": "Matcha Mango Latte",
-      "qty": 14,
-      "amt": 106.61,
+      "qty": 15,
+      "amt": 114.01,
       "pct": 0.7
      },
      {
       "item": "Mango Pomelo Crystal Smoothie",
       "qty": 13,
       "amt": 101.4,
-      "pct": 0.7
+      "pct": 0.6
      },
      {
       "item": "Peach Milk Tea",
@@ -3245,12 +3228,12 @@
       "item": "Pepper Jack Burger",
       "qty": 12,
       "amt": 132.36,
-      "pct": 0.6
+      "pct": 0.5
      },
      {
       "item": "BBQ Burger",
-      "qty": 8,
-      "amt": 89.87,
+      "qty": 9,
+      "amt": 99.86,
       "pct": 0.4
      },
      {
@@ -3263,7 +3246,7 @@
       "item": "Matcha Cookies Cream Swirl Smoothie",
       "qty": 3,
       "amt": 24.15,
-      "pct": 0.2
+      "pct": 0.1
      },
      {
       "item": "Matcha Peach Latte",
@@ -3280,10 +3263,10 @@
     ]
    },
    "total": {
-    "qty_new": 807,
-    "qty_all": 6426,
-    "amt_new": 6642.53,
-    "amt_all": 41458.89
+    "qty_new": 833,
+    "qty_all": 6653,
+    "amt_new": 6889.1,
+    "amt_all": 42973.68
    }
   },
   "last_week": {
@@ -3799,16 +3782,16 @@
  },
  "period_dates": {
   "7d": [
-   "2026-11-28",
-   "2026-12-04"
+   "2026-11-29",
+   "2026-12-05"
   ],
   "14d": [
-   "2026-11-21",
-   "2026-12-04"
+   "2026-11-22",
+   "2026-12-05"
   ],
   "30d": [
-   "2026-11-05",
-   "2026-12-04"
+   "2026-11-06",
+   "2026-12-05"
   ],
   "last_week": [
    "2026-11-23",
@@ -3821,43 +3804,6 @@
  },
  "item_daily": {
   "date": [
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
    "2026-08-05",
    "2026-08-05",
    "2026-08-05",
@@ -8539,44 +8485,42 @@
    "2026-12-04",
    "2026-12-04",
    "2026-12-04",
-   "2026-12-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
-   "2026-08-04",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
    "2026-08-05",
    "2026-08-05",
    "2026-08-05",
@@ -13209,7 +13153,60 @@
    "2026-12-04",
    "2026-12-04",
    "2026-12-04",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05",
+   "2026-12-05"
   ],
   "store": [
    "Azusa",
@@ -17929,8 +17926,22 @@
    "Azusa",
    "Azusa",
    "Azusa",
-   "Azusa",
-   "Azusa",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
+   "Southridge",
    "Southridge",
    "Southridge",
    "Southridge",
@@ -22603,43 +22614,6 @@
    "Southridge"
   ],
   "item": [
-   "Pearl Milk Tea",
-   "Mozza & Hotdog",
-   "Original Hotdog",
-   "Waffle Fries",
-   "Thai Milk Tea",
-   "Jasmine Brown Sugar Pearl Milk Tea",
-   "All Mozzarella",
-   "Potato Mozzarella",
-   "Bubble Waffle",
-   "Strawberry Black Tea on Cloud",
-   "Taro Slush",
-   "Crème Brûlée Milk Tea",
-   "Brown Sugar Pearl with Milk",
-   "Milk Tea",
-   "Lemon Black Tea",
-   "Green Tea",
-   "Mango Green Tea",
-   "Peach & Strawberry Iced Tea",
-   "Mango Pomelo Crystal Smoothie",
-   "Cheddar Hotdog",
-   "Crème Brûlée Brown Sugar Pearl Latte",
-   "2 Ladies Milk Tea",
-   "Jumbo Beef Hotdog",
-   "Rainbow Passion Fruit Green Tea",
-   "Strawberry Latte",
-   "Chocolate with Choco Crumbs",
-   "Lychee Mint Lemonade",
-   "Chunky Mango Coconut Milk Tea",
-   "Cheesy Hot Cheetos Dog",
-   "Fried Chicken Wings",
-   "Green Tea with Salty Cream",
-   "Matcha",
-   "Bubble Gum",
-   "Potato Hotdog",
-   "Chunky Mango Slush",
-   "Chocolate Slush",
-   "Mango Smoothie",
    "Mozza & Hotdog",
    "Lemon Green Tea",
    "Original Hotdog",
@@ -27280,20 +27254,17 @@
    "Mango Rainbow",
    "Hojicha Milk Tea",
    "Rice Cake",
-   "All Mozzarella",
-   "Original Beef Hotdog",
-   "Spring Roll (5 pieces)",
-   "Mozzarella & Cheddar",
-   "Jumbo Beef Hotdog",
    "Rainbow Lemon Green Tea",
-   "Waffle Fries",
+   "Jumbo Beef Hotdog",
+   "Mozzarella & Cheddar",
    "Cheddar Hotdog",
+   "Waffle Fries",
+   "Pearl Milk Tea",
    "Pearl Chocolate",
    "Chunky Mango Slush",
    "Chocolate with Choco Crumbs",
-   "Pearl Milk Tea",
-   "Strawberry Smoothie",
    "Mozza & Hotdog",
+   "Strawberry Smoothie",
    "Fried Chicken Wings",
    "Matcha",
    "Jasmine Milk Tea",
@@ -27302,63 +27273,64 @@
    "Chunky Mango Coconut Milk Tea",
    "2 Ladies Milk Tea",
    "Potato Mozzarella",
+   "BSP Taro",
+   "Popping Blue Moon",
+   "Onion Rings",
    "Crunchy Fries",
    "Black Tea with Salty Cream",
-   "Popping Blue Moon",
-   "BSP Taro",
-   "Onion Rings",
-   "Rainbow Passion Fruit Green Tea",
    "Potato Hotdog",
+   "Rainbow Passion Fruit Green Tea",
    "Thai Milk Tea",
-   "Tropical Special",
+   "Spring Roll (5 pieces)",
+   "All Mozzarella",
    "Delivery Fees",
+   "Tropical Special",
    "Grapefruit Green Tea",
    "Mango Pomelo Crystal Smoothie",
-   "All Cheddar",
    "BSP Jasmine Milk Tea",
+   "All Cheddar",
    "Potstickers",
    "Hot Cheetos Mozzarella",
    "BSP with Fresh Milk",
-   "Taro Slush",
    "BSP Pudding Fresh Milk",
+   "Taro Slush",
    "Green Tea",
-   "Popping Blue Moon",
-   "Passion Fruit & Mango Slush",
-   "Potato Hotdog",
-   "Pudding Milk Tea",
-   "Mozza Hotdog",
+   "Delivery Fees",
+   "Original Beef Hotdog",
    "All Mozzarella",
+   "Spring Roll (5 pieces)",
    "Pearl Milk Tea",
-   "Original Hotdog",
-   "Matcha Strawberry Love",
-   "Brown Sugar Pearl with Fresh Milk",
-   "Potato Mozzarella",
-   "Cheddar Hotdog",
-   "Chunky Mango Coconut Milk Tea",
-   "Strawberry Black Tea on Cloud",
-   "Toppings",
-   "Brown Sugar Pearl Matcha Smoothie",
-   "Cheesy Hot Cheetos Hotdog",
-   "Taro",
-   "Mango Rainbow",
-   "Strawberry Black Tea",
-   "Strawberry Smoothie",
-   "Jasmine Brown Sugar Pearl Milk Tea",
-   "Passion Fruit Green Tea",
-   "Tropical Special",
-   "Cold Brew Coffee",
-   "Strawberry Latte",
+   "Passion Fruit & Mango Slush",
+   "Mozza & Hotdog",
+   "Mango Green Tea",
+   "Passion Fruit Black Tea",
+   "Hot Cheetos Mozzarella",
+   "Mozzarella & Cheddar",
    "Jumbo Beef Hotdog",
-   "2 Ladies Chocolate",
-   "Crème Brûlée Milk Tea",
-   "Lychee Mint Lemonade",
    "Mango Pomelo Crystal Smoothie",
-   "Chunky Mango Slush",
-   "Matcha Latte",
-   "Matcha Strawberry Smoothie",
-   "Spicy Mango Slush",
-   "Cold Brew Latte",
-   "Chocolate Slush",
+   "Lemon Green Tea",
+   "Potato Hotdog",
+   "Hojicha Milk Tea",
+   "Hot Cheetos Beef Hotdog",
+   "Mango Rainbow",
+   "Rainbow Passion Fruit Black Tea",
+   "BSP with Fresh Milk",
+   "Green Tea",
+   "Mango Smoothie",
+   "Waffle Fries",
+   "Tropical Special",
+   "Strawberry Candy Pop",
+   "Potstickers",
+   "Crunchy Fries",
+   "Strawberry Smoothie",
+   "Thai Milk Tea",
+   "Cheddar Hotdog",
+   "Potato Mozzarella",
+   "Rainbow Passion Fruit Green Tea",
+   "Matcha",
+   "Taro Slush",
+   "Boneless Chicken Wings",
+   "Bottled Water",
    "Bubble Gum",
    "Mozzarella & Cheddar",
    "Taro Slush",
@@ -31946,8 +31918,8 @@
    "Crème Brûlée Brown Sugar Pearl Latte",
    "Passion Fruit & Mango Slush",
    "Mango Smoothie",
-   "Jumbo Beef Hotdog",
    "Mozzarella & Cheddar",
+   "Jumbo Beef Hotdog",
    "Rainbow Passion Fruit Green Tea",
    "Mango Green Tea",
    "Pearl Milk Tea",
@@ -31960,20 +31932,20 @@
    "Strawberry Slush",
    "Chicken Sandwich",
    "Mozza Hotdog",
-   "Potato Mozzarella",
    "Potstickers",
    "Waffle Fries",
+   "Potato Mozzarella",
    "Hotdog",
-   "Coke",
    "Crunchy Fries",
+   "Coke",
    "Tropical Special",
    "Passion Fruit & Mango Slush",
    "All Mozzarella",
    "Chicken Tenders",
    "Potato Hotdog",
    "Strawberry Smoothie",
-   "Rainbow Passion Fruit Black Tea",
    "2 Ladies Milk Tea",
+   "Rainbow Passion Fruit Black Tea",
    "Pearl Chocolate",
    "Chunky Mango Coconut Milk Tea",
    "Cheesy Hot Cheetos Beef Hotdog",
@@ -31991,46 +31963,62 @@
    "Original Hotdog",
    "Diet Coke",
    "Strawberry Candy Pop",
-   "Matcha Strawberry Love"
+   "Matcha Strawberry Love",
+   "Original Hotdog",
+   "Crunchy Fries",
+   "Cold Brew Latte",
+   "Chicken Sandwich",
+   "Hotdog",
+   "Potato Hotdog",
+   "Bottled Water",
+   "Lychee Mint Lemonade",
+   "Popping Blue Moon",
+   "32oz Quencher Cup",
+   "Lemon King",
+   "Waffle Fries",
+   "Mango Rainbow",
+   "All Mozzarella",
+   "Potato Mozzarella",
+   "BSP Jasmine Milk Tea",
+   "Mozza Hotdog",
+   "Mozzarella & Cheddar",
+   "BSP Matcha w/ Salty Cream",
+   "Chicken Tenders",
+   "Passion Fruit & Mango Slush",
+   "Tropical Special",
+   "Cheesy Hot Cheetos Beef Hotdog",
+   "BSP with Fresh Milk",
+   "BBQ Burger",
+   "Strawberry Smoothie",
+   "Coke",
+   "Pearl Milk Tea",
+   "All Cheddar",
+   "Diet Coke",
+   "Thai Milk Tea",
+   "Pearl Chocolate",
+   "Crème Brûlée Brown Sugar Pearl Latte",
+   "Lemon Green Tea",
+   "Sprite",
+   "Matcha Strawberry Latte",
+   "Matcha Latte",
+   "Mango Smoothie",
+   "Chocolate",
+   "Chunky Mango Slush",
+   "Strawberry Black Tea on Cloud",
+   "Mango Green Tea",
+   "Jasmine Milk Tea",
+   "Bacon & Cheese Burger",
+   "Classic Burger",
+   "Chocolate Slush",
+   "Matcha",
+   "Crème Brûlée Milk Tea",
+   "Matcha Mango Latte",
+   "Milk Tea",
+   "Matcha Strawberry Love",
+   "Strawberry Candy Pop",
+   "Taro Slush"
   ],
   "category": [
-   "Drinks",
-   "Hotdog",
-   "Hotdog",
-   "Snack",
-   "Drinks",
-   "Drinks",
-   "Hotdog",
-   "Hotdog",
-   "Snack",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Hotdog",
-   "Drinks",
-   "Drinks",
-   "Hotdog",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Snack",
-   "Snack",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Hotdog",
-   "Drinks",
-   "Drinks",
-   "Drinks",
    "Hotdog",
    "Drinks",
    "Hotdog",
@@ -36671,20 +36659,17 @@
    "Drinks",
    "Drinks",
    "Hotdog",
+   "Drinks",
+   "Hotdog",
    "Hotdog",
    "Hotdog",
    "Snack",
-   "Hotdog",
-   "Hotdog",
-   "Drinks",
-   "Snack",
-   "Hotdog",
-   "Drinks",
    "Drinks",
    "Drinks",
    "Drinks",
    "Drinks",
    "Hotdog",
+   "Drinks",
    "Snack",
    "Drinks",
    "Drinks",
@@ -36693,63 +36678,64 @@
    "Drinks",
    "Drinks",
    "Hotdog",
+   "Drinks",
+   "Drinks",
    "Snack",
-   "Drinks",
-   "Drinks",
-   "Drinks",
    "Snack",
    "Drinks",
    "Hotdog",
    "Drinks",
    "Drinks",
+   "Snack",
+   "Hotdog",
    "Delivery fee",
    "Drinks",
    "Drinks",
+   "Drinks",
+   "Drinks",
+   "Hotdog",
+   "Snack",
+   "Snack",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Delivery fee",
+   "Hotdog",
+   "Hotdog",
+   "Snack",
+   "Drinks",
+   "Drinks",
+   "Hotdog",
+   "Drinks",
+   "Drinks",
+   "Snack",
+   "Hotdog",
+   "Hotdog",
+   "Drinks",
+   "Drinks",
    "Hotdog",
    "Drinks",
    "Snack",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
    "Snack",
    "Drinks",
    "Drinks",
+   "Snack",
+   "Snack",
+   "Drinks",
+   "Drinks",
+   "Hotdog",
+   "Hotdog",
    "Drinks",
    "Drinks",
    "Drinks",
-   "Drinks",
-   "Hotdogs",
-   "Drinks",
-   "Hotdogs",
-   "Hotdogs",
-   "Drinks",
-   "Hotdogs",
-   "Drinks",
-   "Drinks",
-   "Hotdogs",
-   "Hotdogs",
-   "Drinks",
-   "Drinks",
-   "Snacks",
-   "Drinks",
-   "Snacks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Hotdogs",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
-   "Drinks",
+   "Snack",
+   "Snack",
    "Drinks",
    "Hotdogs",
    "Drinks",
@@ -41351,12 +41337,12 @@
    "Drinks",
    "Snacks",
    "Hotdogs",
+   "Snacks",
+   "Snacks",
    "Hotdogs",
    "Snacks",
    "Snacks",
    "Snacks",
-   "Snacks",
-   "Snacks",
    "Drinks",
    "Drinks",
    "Hotdogs",
@@ -41381,47 +41367,63 @@
    "Snacks",
    "Hotdogs",
    "Snacks",
+   "Drinks",
+   "Drinks",
+   "Hotdogs",
+   "Snacks",
+   "Drinks",
+   "Snacks",
+   "Snacks",
+   "Hotdogs",
+   "Snacks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Hotdogs",
+   "Hotdogs",
+   "Drinks",
+   "Hotdogs",
+   "Hotdogs",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Hotdogs",
+   "Snacks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Snacks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Snacks",
+   "Snacks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
+   "Drinks",
    "Drinks",
    "Drinks"
   ],
   "qty": [
-   3,
-   7,
-   5,
-   1,
-   2,
-   2,
-   4,
-   2,
-   1,
-   1,
-   1,
-   4,
-   1,
-   2,
-   1,
-   2,
-   3,
-   1,
-   4,
-   1,
-   1,
-   2,
-   4,
-   1,
-   1,
-   2,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
    11,
    1,
    8,
@@ -46062,20 +46064,17 @@
    1,
    2,
    1,
-   5,
-   2,
-   2,
    2,
    6,
    2,
-   1,
    6,
-   1,
-   2,
    1,
    9,
    1,
+   2,
+   1,
    6,
+   1,
    3,
    1,
    2,
@@ -46085,58 +46084,59 @@
    1,
    4,
    1,
-   1,
    2,
    1,
    1,
-   3,
    1,
+   1,
+   3,
    5,
    1,
-   2,
-   1,
-   1,
-   1,
-   2,
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   4,
-   2,
-   8,
-   1,
-   11,
-   12,
    3,
-   9,
-   4,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   7,
+   5,
+   2,
    10,
+   3,
+   10,
+   1,
+   2,
+   3,
    9,
-   2,
-   3,
+   6,
    2,
    1,
    1,
-   2,
-   2,
-   3,
-   2,
-   2,
-   2,
-   2,
+   1,
+   1,
    3,
    1,
+   3,
    1,
    2,
+   1,
+   2,
+   1,
    2,
    1,
    1,
-   1,
-   1,
-   1,
+   3,
+   5,
+   5,
+   4,
    1,
    1,
    1,
@@ -50728,8 +50728,8 @@
    1,
    2,
    1,
-   4,
    5,
+   4,
    4,
    1,
    4,
@@ -50742,12 +50742,12 @@
    3,
    2,
    7,
+   1,
+   1,
    5,
-   1,
-   1,
    4,
-   2,
    6,
+   2,
    4,
    4,
    10,
@@ -50773,46 +50773,62 @@
    2,
    1,
    1,
+   1,
+   13,
+   6,
+   1,
+   6,
+   20,
+   4,
+   7,
+   4,
+   6,
+   2,
+   1,
+   1,
+   3,
+   33,
+   14,
+   3,
+   28,
+   9,
+   2,
+   14,
+   13,
+   3,
+   2,
+   20,
+   1,
+   5,
+   6,
+   6,
+   1,
+   1,
+   1,
+   3,
+   3,
+   2,
+   6,
+   2,
+   1,
+   4,
+   2,
+   4,
+   1,
+   5,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
    1
   ],
   "amt": [
-   13.93,
-   34.33,
-   23.96,
-   4.76,
-   10.7,
-   10.2,
-   23.76,
-   12.58,
-   9.3,
-   9.3,
-   7.26,
-   26.31,
-   7.55,
-   12.35,
-   6.55,
-   9.07,
-   9.57,
-   8.3,
-   31.5,
-   5.99,
-   7.3,
-   8.16,
-   14.38,
-   6.3,
-   7.05,
-   14.25,
-   8.5,
-   6.8,
-   11.88,
-   9.6,
-   5.8,
-   6.8,
-   7.85,
-   6.99,
-   15.5,
-   6.05,
-   6.8,
    66.89,
    2.9,
    28.93,
@@ -55453,20 +55469,17 @@
    7.05,
    13.6,
    2.99,
-   32.35,
-   7.48,
-   5.64,
-   7.79,
-   21.57,
    7.86,
-   6.35,
+   21.57,
+   7.79,
    23.97,
+   6.35,
+   34.35,
    7.86,
    17.7,
    8.1,
-   34.35,
-   8.46,
    45.54,
+   8.46,
    26.5,
    7.92,
    13.6,
@@ -55475,63 +55488,64 @@
    8.16,
    9.06,
    32.2,
+   6.8,
+   13.86,
+   5.79,
    4.29,
    5.8,
-   13.86,
-   6.8,
-   5.79,
-   14.61,
    6.99,
+   14.61,
    26.2,
-   7.56,
+   3.65,
+   20.37,
    0.0,
+   7.56,
    6.8,
    7.5,
-   7.19,
    22.32,
+   7.19,
    7.19,
    7.99,
    7.8,
-   7.55,
    7.1,
-   5.55,
-   27.2,
-   14.6,
-   53.73,
-   5.8,
-   81.89,
-   87.88,
-   20.45,
-   48.15,
-   30.95,
-   73.75,
-   71.11,
-   11.98,
-   20.4,
-   16.25,
-   0.75,
-   8.25,
-   13.98,
-   13.35,
-   18.7,
-   14.25,
-   15.85,
-   14.6,
-   14.35,
-   19.36,
-   5.5,
-   8.3,
-   11.98,
-   17.1,
-   6.8,
-   6.95,
-   7.5,
-   0.0,
-   7.9,
-   8.55,
    7.55,
+   5.55,
+   0.0,
+   28.44,
+   29.95,
+   5.98,
+   31.11,
+   14.06,
+   71.9,
+   6.3,
+   12.6,
+   27.17,
+   38.95,
+   26.37,
+   15.0,
+   5.8,
+   6.99,
    6.25,
-   6.55,
+   6.31,
+   18.77,
+   6.3,
+   21.15,
+   5.55,
+   14.35,
+   5.29,
+   13.86,
+   6.85,
+   11.98,
+   4.29,
+   8.55,
+   20.4,
+   20.37,
+   40.26,
+   16.92,
+   5.8,
+   6.8,
+   7.29,
+   1.99,
    6.35,
    16.98,
    36.46,
@@ -60119,8 +60133,8 @@
    7.8,
    13.1,
    7.3,
-   20.37,
    27.65,
+   20.37,
    16.32,
    6.05,
    27.51,
@@ -60133,20 +60147,20 @@
    25.15,
    19.97,
    51.93,
-   42.74,
    7.19,
    6.35,
+   42.74,
    10.0,
-   3.98,
    25.74,
+   3.98,
    25.51,
    28.45,
    75.89,
    46.94,
    13.98,
    8.3,
-   16.32,
    17.52,
+   16.32,
    7.05,
    7.3,
    48.93,
@@ -60164,12 +60178,65 @@
    9.98,
    1.99,
    7.05,
+   7.55,
+   74.11,
+   25.74,
+   6.25,
+   57.92,
+   50.49,
+   27.96,
+   13.93,
+   28.55,
+   40.8,
+   16.32,
+   8.05,
+   5.29,
+   17.42,
+   245.56,
+   117.05,
+   31.82,
+   199.97,
+   68.4,
+   16.85,
+   127.85,
+   84.12,
+   19.36,
+   13.98,
+   145.27,
+   9.99,
+   39.25,
+   11.94,
+   26.71,
+   5.99,
+   1.99,
+   8.76,
+   22.56,
+   23.4,
+   13.35,
+   11.94,
+   14.8,
+   7.9,
+   29.95,
+   13.35,
+   30.0,
+   7.75,
+   32.5,
+   7.1,
+   12.98,
+   19.98,
+   7.3,
+   7.05,
+   7.55,
+   7.4,
+   6.8,
+   7.55,
+   7.05,
    7.55
   ]
  },
  "item_daily_range": [
-  "2026-08-04",
-  "2026-12-04"
+  "2026-08-05",
+  "2026-12-05"
  ],
  "new_items_list": {
   "Azusa": [
@@ -60228,10 +60295,10 @@
  "week": {
   "this": {
    "Azusa": {
-    "sales": 2443.11,
-    "cups": 250,
-    "food": 162,
-    "tc": 173
+    "sales": 3013.06,
+    "cups": 293,
+    "food": 222,
+    "tc": 215
    },
    "Southridge": {
     "sales": 6310.49,
@@ -60240,10 +60307,10 @@
     "tc": 524
    },
    "total": {
-    "sales": 8753.6,
-    "cups": 648,
-    "food": 706,
-    "tc": 697
+    "sales": 9323.55,
+    "cups": 691,
+    "food": 766,
+    "tc": 739
    }
   },
   "last": {
@@ -60270,31 +60337,28 @@
  "channel_mix": {
   "Azusa": {
    "this": {
-    "Dine In": 83,
-    "Pickup": 75,
-    "Delivery": 58
+    "Dine In": 85,
+    "Pickup": 74,
+    "Delivery": 56
    },
    "last": {
     "Dine In": 78,
-    "Pickup": 62,
-    "Delivery": 44
+    "Pickup": 67,
+    "Delivery": 47
    }
   },
   "Southridge": {
    "this": {
-    "Dine In": 395,
-    "Pickup": 89,
+    "Dine In": 409,
+    "Pickup": 93,
     "Delivery": 22
    },
    "last": {
-    "Dine In": 541,
+    "Dine In": 539,
     "Pickup": 150,
-    "Delivery": 13
+    "Delivery": 16
    }
   }
  },
- "partial": [
-  "daily:Southridge:2026-12-04",
-  "daily:Azusa:2026-12-05"
- ]
+ "partial": []
 }
