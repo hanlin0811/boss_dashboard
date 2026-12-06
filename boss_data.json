@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-06",
- "generated_ts": "2026-12-06T12:06:44-08:00",
+ "generated_ts": "2026-12-06T15:34:44-08:00",
  "full_ts": "2026-12-06T12:06:44-08:00",
  "stores": [
   "Azusa",
@@ -60347,7 +60347,6 @@
   }
  },
  "partial": [
-  "daily:Southridge:2026-12-05",
   "items",
   "channel_mix"
  ]
