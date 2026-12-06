@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-05",
- "generated_ts": "2026-12-05T18:13:26-08:00",
+ "generated_ts": "2026-12-05T22:31:23-08:00",
  "full_ts": "2026-12-05T09:10:36-08:00",
  "stores": [
   "Azusa",
@@ -1255,6 +1255,13 @@
     "cups": 54,
     "food": 72,
     "tc": 65
+   },
+   {
+    "date": "2026-12-05",
+    "sales": 1853.5,
+    "cups": 106,
+    "food": 175,
+    "tc": 158
    }
   ]
  },
@@ -1353,8 +1360,8 @@
     "sales": 1824.88,
     "cups": 183,
     "tc": 122,
-    "sales_ly": 1500.34,
-    "tc_ly": 99
+    "sales_ly": 2030.3,
+    "tc_ly": 135
    }
   ],
   "Southridge": [
@@ -1448,11 +1455,11 @@
    },
    {
     "month": "2026-12",
-    "sales": 2371.63,
-    "cups": 166,
-    "tc": 213,
-    "sales_ly": 2297.23,
-    "tc_ly": 208
+    "sales": 4225.13,
+    "cups": 272,
+    "tc": 371,
+    "sales_ly": 3015.23,
+    "tc_ly": 275
    }
   ]
  },
@@ -60221,42 +60228,42 @@
  "week": {
   "this": {
    "Azusa": {
-    "sales": 3170.9,
-    "cups": 318,
-    "food": 204,
-    "tc": 215
+    "sales": 2443.11,
+    "cups": 250,
+    "food": 162,
+    "tc": 173
    },
    "Southridge": {
-    "sales": 6044.26,
-    "cups": 395,
-    "food": 500,
-    "tc": 506
+    "sales": 6310.49,
+    "cups": 398,
+    "food": 544,
+    "tc": 524
    },
    "total": {
-    "sales": 9215.16,
-    "cups": 713,
-    "food": 704,
-    "tc": 721
+    "sales": 8753.6,
+    "cups": 648,
+    "food": 706,
+    "tc": 697
    }
   },
   "last": {
    "Azusa": {
-    "sales": 2571.14,
-    "cups": 270,
-    "food": 151,
-    "tc": 184
+    "sales": 2722.63,
+    "cups": 290,
+    "food": 154,
+    "tc": 192
    },
    "Southridge": {
-    "sales": 9002.27,
-    "cups": 635,
-    "food": 691,
-    "tc": 704
+    "sales": 8766.24,
+    "cups": 621,
+    "food": 678,
+    "tc": 705
    },
    "total": {
-    "sales": 11573.41,
-    "cups": 905,
-    "food": 842,
-    "tc": 888
+    "sales": 11488.87,
+    "cups": 911,
+    "food": 832,
+    "tc": 897
    }
   }
  },
@@ -60286,5 +60293,8 @@
    }
   }
  },
- "partial": []
+ "partial": [
+  "daily:Southridge:2026-12-04",
+  "daily:Azusa:2026-12-05"
+ ]
 }
