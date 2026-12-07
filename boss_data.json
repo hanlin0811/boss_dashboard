@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-06",
- "generated_ts": "2026-12-06T18:02:28-08:00",
+ "generated_ts": "2026-12-07T00:57:31-08:00",
  "full_ts": "2026-12-06T12:06:44-08:00",
  "stores": [
   "Azusa",
@@ -630,6 +630,13 @@
     "cups": 43,
     "food": 60,
     "tc": 42
+   },
+   {
+    "date": "2026-12-06",
+    "sales": 621.05,
+    "cups": 65,
+    "food": 33,
+    "tc": 39
    }
   ],
   "Southridge": [
@@ -1255,6 +1262,13 @@
     "cups": 106,
     "food": 175,
     "tc": 158
+   },
+   {
+    "date": "2026-12-06",
+    "sales": 1514.17,
+    "cups": 103,
+    "food": 122,
+    "tc": 117
    }
   ]
  },
@@ -1350,11 +1364,11 @@
    },
    {
     "month": "2026-12",
-    "sales": 2394.83,
-    "cups": 226,
-    "tc": 164,
-    "sales_ly": 2030.3,
-    "tc_ly": 135
+    "sales": 3015.88,
+    "cups": 291,
+    "tc": 203,
+    "sales_ly": 2660.41,
+    "tc_ly": 172
    }
   ],
   "Southridge": [
@@ -1448,11 +1462,11 @@
    },
    {
     "month": "2026-12",
-    "sales": 4225.13,
-    "cups": 272,
-    "tc": 371,
-    "sales_ly": 3015.23,
-    "tc_ly": 275
+    "sales": 5739.3,
+    "cups": 375,
+    "tc": 488,
+    "sales_ly": 5208.06,
+    "tc_ly": 465
    }
   ]
  },
@@ -60281,42 +60295,42 @@
  "week": {
   "this": {
    "Azusa": {
-    "sales": 3013.06,
-    "cups": 293,
-    "food": 222,
-    "tc": 215
+    "sales": 3178.65,
+    "cups": 310,
+    "food": 224,
+    "tc": 217
    },
    "Southridge": {
-    "sales": 6310.49,
-    "cups": 398,
-    "food": 544,
-    "tc": 524
+    "sales": 6264.59,
+    "cups": 409,
+    "food": 536,
+    "tc": 528
    },
    "total": {
-    "sales": 9323.55,
-    "cups": 691,
-    "food": 766,
-    "tc": 739
+    "sales": 9443.24,
+    "cups": 719,
+    "food": 760,
+    "tc": 745
    }
   },
   "last": {
    "Azusa": {
-    "sales": 2722.63,
-    "cups": 290,
-    "food": 154,
-    "tc": 192
+    "sales": 2787.22,
+    "cups": 300,
+    "food": 163,
+    "tc": 201
    },
    "Southridge": {
-    "sales": 8766.24,
-    "cups": 621,
-    "food": 678,
-    "tc": 705
+    "sales": 9029.55,
+    "cups": 629,
+    "food": 710,
+    "tc": 718
    },
    "total": {
-    "sales": 11488.87,
-    "cups": 911,
-    "food": 832,
-    "tc": 897
+    "sales": 11816.77,
+    "cups": 929,
+    "food": 873,
+    "tc": 919
    }
   }
  },
@@ -60347,6 +60361,7 @@
   }
  },
  "partial": [
+  "daily:Southridge:2026-12-05",
   "items",
   "channel_mix"
  ]
