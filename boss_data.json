@@ -1,20 +1,13 @@
 {
- "generated_at": "2026-12-06",
- "generated_ts": "2026-12-07T02:49:33-08:00",
- "full_ts": "2026-12-07T02:49:33-08:00",
+ "generated_at": "2026-12-07",
+ "generated_ts": "2026-12-07T10:10:15-08:00",
+ "full_ts": "2026-12-07T10:10:15-08:00",
  "stores": [
   "Azusa",
   "Southridge"
  ],
  "daily": {
   "Azusa": [
-   {
-    "date": "2026-09-07",
-    "sales": 534.91,
-    "cups": 62,
-    "food": 36,
-    "tc": 41
-   },
    {
     "date": "2026-09-08",
     "sales": 396.13,
@@ -640,13 +633,6 @@
    }
   ],
   "Southridge": [
-   {
-    "date": "2026-09-07",
-    "sales": 906.87,
-    "cups": 77,
-    "food": 56,
-    "tc": 70
-   },
    {
     "date": "2026-09-08",
     "sales": 524.42,
@@ -60361,6 +60347,7 @@
   }
  },
  "partial": [
-  "items"
+  "items",
+  "channel_mix"
  ]
 }
