@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-15",
- "generated_ts": "2026-12-15T22:12:24-08:00",
- "full_ts": "2026-12-15T09:15:32-08:00",
+ "generated_ts": "2026-12-15T22:13:11-08:00",
+ "full_ts": "2026-12-15T22:13:11-08:00",
  "stores": [
   "Azusa",
   "Southridge"
@@ -60831,30 +60831,30 @@
  "channel_mix": {
   "Azusa": {
    "this": {
-    "Dine In": 93,
-    "Pickup": 85,
-    "Delivery": 57
+    "Dine In": 95,
+    "Pickup": 80,
+    "Delivery": 62
    },
    "last": {
-    "Dine In": 84,
-    "Pickup": 90,
-    "Delivery": 64
+    "Dine In": 89,
+    "Pickup": 99,
+    "Delivery": 65
    }
   },
   "Southridge": {
    "this": {
-    "Dine In": 506,
-    "Pickup": 123,
-    "Delivery": 44
+    "Dine In": 519,
+    "Pickup": 122,
+    "Delivery": 35
    },
    "last": {
     "Dine In": 424,
-    "Pickup": 88,
-    "Delivery": 23
+    "Pickup": 92,
+    "Delivery": 30
    }
   }
  },
  "partial": [
-  "channel_mix"
+  "items"
  ]
 }
