@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-21",
- "generated_ts": "2026-12-21T18:00:14-08:00",
+ "generated_ts": "2026-12-21T21:46:55-08:00",
  "full_ts": "2026-12-21T09:01:04-08:00",
  "stores": [
   "Azusa",
@@ -1353,8 +1353,8 @@
     "sales": 9533.76,
     "cups": 949,
     "tc": 677,
-    "sales_ly": 8518.66,
-    "tc_ly": 524
+    "sales_ly": 9186.05,
+    "tc_ly": 558
    }
   ],
   "Southridge": [
@@ -1451,8 +1451,8 @@
     "sales": 22418.05,
     "cups": 1551,
     "tc": 1866,
-    "sales_ly": 21972.48,
-    "tc_ly": 1895
+    "sales_ly": 24702.11,
+    "tc_ly": 2120
    }
   ]
  },
@@ -61003,42 +61003,42 @@
  "week": {
   "this": {
    "Azusa": {
-    "sales": 3184.95,
-    "cups": 324,
-    "food": 222,
-    "tc": 237
+    "sales": 2753.42,
+    "cups": 293,
+    "food": 177,
+    "tc": 204
    },
    "Southridge": {
-    "sales": 8534.01,
-    "cups": 610,
-    "food": 691,
-    "tc": 729
+    "sales": 7851.9,
+    "cups": 542,
+    "food": 643,
+    "tc": 658
    },
    "total": {
-    "sales": 11718.96,
-    "cups": 934,
-    "food": 913,
-    "tc": 966
+    "sales": 10605.32,
+    "cups": 835,
+    "food": 820,
+    "tc": 862
    }
   },
   "last": {
    "Azusa": {
-    "sales": 3332.93,
-    "cups": 334,
-    "food": 228,
-    "tc": 237
+    "sales": 3424.95,
+    "cups": 321,
+    "food": 254,
+    "tc": 235
    },
    "Southridge": {
-    "sales": 8144.74,
-    "cups": 566,
-    "food": 650,
-    "tc": 649
+    "sales": 8233.99,
+    "cups": 588,
+    "food": 657,
+    "tc": 673
    },
    "total": {
-    "sales": 11477.67,
-    "cups": 900,
-    "food": 878,
-    "tc": 886
+    "sales": 11658.94,
+    "cups": 909,
+    "food": 911,
+    "tc": 908
    }
   }
  },
@@ -61068,5 +61068,9 @@
    }
   }
  },
- "partial": []
+ "partial": [
+  "daily:Southridge:2026-12-20",
+  "daily:Azusa:2026-12-21",
+  "daily:Southridge:2026-12-21"
+ ]
 }
